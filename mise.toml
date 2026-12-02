@@ -1,0 +1,9 @@
+[env]
+_.file = ".env"
+
+[tools]
+# Descomenta el stack a utilizar dependiendo el proyecto
+# node = "22"
+# go = "1.23"
+# python = "3.12"
+
