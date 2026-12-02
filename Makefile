@@ -6,6 +6,7 @@ export
 setup: ## Prepara el entorno local por primera vez
 	@test -f .env || cp .env.example .env
 	@mise install
+	npm ci
 
 up: ## Levanta los contenedores definidos en COMPOSE_PROFILES
 	docker compose up -d
