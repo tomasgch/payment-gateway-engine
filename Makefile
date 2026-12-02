@@ -22,12 +22,11 @@ logs: ## Sigue los logs de los contenedores
 clean: ## Elimina contenedores y volumenes de datos locales
 	docker compose down -v
 
-dev: ## Inicia el servidor en modo desarrollo (personalizar por stack)
-	@echo "Define el comando de desarrollo en el Makefile (ej. npm run start:dev o go run ./cmd/api)"
+dev: ## Inicia el servidor NetJS en modo desarrollo con recarga automatica
+	npm run start:dev
 
-test: ## Ejecuta la suite de pruebas (personalizar por stack)
-	@echo "Define el comando de pruebas en el Makefile (ej. npm test o go test ./...)"
+test: ## Ejecuta la suite de pruebas unitarias
+	npm test
 
-lint: ## Ejecuta analisis estatico de codigo (personalziar por stack)
-	@echo "Define el comando de linter en el Makefile (ej. npm run lint o golangci-lint run)"
-
+lint: ## Ejecuta ESLint sobre el codigo TypeScript
+	npm run lint
